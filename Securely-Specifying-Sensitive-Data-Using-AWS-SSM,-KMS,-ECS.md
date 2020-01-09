@@ -11,6 +11,8 @@ Storing credentials in AWS SSM Parameter Store, then retrieves and inject in ECS
 4. Specify parameter ARN in the environment section of Task definition
 5. Run task
 
+
+![](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1#G1MlYmtQatf5s1Xk4s7suwvIoeRlv85f3l)
  
 Refs:
 1) https://docs.aws.amazon.com/AmazonECS/latest/developerguide/specifying-sensitive-data.html#secrets-create-parameter
